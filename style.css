@@ -1,0 +1,193 @@
+ *{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+ }
+ 
+
+ /* header */
+ .header{
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 20px;
+ }
+ .header h2{
+font-size: 24px;
+
+ }
+ .cuut ul{
+
+display: flex;
+gap: 20px;
+list-style: none;
+
+ }
+ .cuut li{
+font-size: 16px;
+cursor: pointer;
+
+
+ }
+
+
+ 
+ .Hero-section{
+padding: 80px 20px;
+
+ }
+ .Hero-section h1{
+font-size: 32px;
+ margin-bottom: 10px;
+
+ }
+ .Hero-section p{
+font-size: 18px;
+color: #555;
+
+ }
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #2b3238;
+    color: white;
+}
+
+
+
+ 
+.Hero-section {
+    height: 480px;
+    background-image: url("hoome.jpeg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 40px;
+}
+.Hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+
+.Hero-section p {
+    position: relative;
+    z-index: 2;
+}
+
+.Hero-section h1 {
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.Hero-section p {
+    font-size: 18px;
+    margin-top: 10px;
+    opacity: 0.8;
+}
+/* <!-- OUR SERVICES  */
+.services-section{
+/* width: 100%; */
+/* max-width: 1150px; */
+margin: 40px auto;
+padding: 20px;
+background: #1b1f22;
+border-radius: 15px;
+}
+.services-section h2{
+color: white;
+font-size: 38px;
+margin-bottom: 25px;
+}
+.services-container{
+
+display: grid;
+grid-template-columns: repeat(4 ,1fr);
+gap: 20px;
+
+}
+.service-box{
+
+background-color: #101214;
+padding: 15px;
+border-radius: 10px;
+color: white;
+}
+.service-box img{
+width: 100px;
+height: 100px;
+/* object-fit: cover; */
+border-radius: 8px;
+}
+.service-box h3{
+margin-top: 12px;
+font-size: 22px;
+}
+.service-box h4{
+margin-top: 5px;
+font-size: 16px;
+font-weight: 600;
+
+}
+.service-box p{
+margin-top: 10px;
+font-size: 14px;
+opacity: 0.7;
+
+}
+
+/* house plan */
+.house-plan{
+width: 100%;
+/* max-width: 1150px; */
+margin: 40px auto;
+padding: 30px;
+background: #1b1f22;
+border-radius: 15px;
+color: white;
+}
+.house-plan h2{
+font-size: 38px;
+margin-bottom: 10px;
+
+}
+.area{
+font-size: 16px;
+opacity: 0.8;
+margin-bottom: 25px;
+
+}
+.Plan-content{
+display: flex;
+justify-content: center;
+align-items: flex-start;
+gap: 30px;
+}
+.plan-text ul{
+    list-style: none;
+padding: 0;
+}
+.plan-text li{
+display: flex;
+justify-content: space-between;
+/* margin-bottom: 12px; */
+font-size: 16px;
+border-bottom: 1px solid rgba(225,225,225,0.1);
+}
+.plan-text span{
+opacity: 0.9;
+}
+.plan-img{
+width: 330px;
+border-radius: 10px;
+object-fit: cover;
+}
